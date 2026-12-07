@@ -1,5 +1,7 @@
 # cabocha2ud
 
+研究用に開発されたルールベースの変換ツールです。現在も開発中です。
+
 ## 動作環境
 
 Python3.13（3.13.X）にて動作確認済み。
@@ -213,6 +215,11 @@ elements:
 
 ## 長単位情報つき単語のフォーマットの仕様
 
-下記に揃えていく、フォーマットは以下参照
+下記に揃えたものを想定している。フォーマット情報も以下を参照。
 
 <https://github.com/udjapanese/UD-Japanese-GSDPUD-Cabocha>
+
+## License
+
+This software is released under the MIT License.
+See [LICENSE](LICENSE) for details.
